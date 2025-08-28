@@ -1,5 +1,4 @@
 "use client"
-
 import { useState } from "react"
 import "../styles/menu.css"
 
@@ -13,7 +12,7 @@ const Menu = () => {
     { id: "drinks", name: "Ichimliklar" },
     { id: "desserts", name: "Shirinliklar" },
   ]
-
+// fdfdddfdfdfdf` bv3 ee2w2`
   const menuItems = [
     {
       id: 1,
